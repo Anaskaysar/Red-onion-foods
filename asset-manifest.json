@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/Red-onion-foods/static/css/main.6be7ee97.chunk.css",
-    "main.js": "/Red-onion-foods/static/js/main.af028a36.chunk.js",
-    "main.js.map": "/Red-onion-foods/static/js/main.af028a36.chunk.js.map",
+    "main.js": "/Red-onion-foods/static/js/main.a5f3425d.chunk.js",
+    "main.js.map": "/Red-onion-foods/static/js/main.a5f3425d.chunk.js.map",
     "runtime-main.js": "/Red-onion-foods/static/js/runtime-main.1d706670.js",
     "runtime-main.js.map": "/Red-onion-foods/static/js/runtime-main.1d706670.js.map",
     "static/js/2.1060d4d7.chunk.js": "/Red-onion-foods/static/js/2.1060d4d7.chunk.js",
@@ -20,6 +20,6 @@
     "static/js/runtime-main.1d706670.js",
     "static/js/2.1060d4d7.chunk.js",
     "static/css/main.6be7ee97.chunk.css",
-    "static/js/main.af028a36.chunk.js"
+    "static/js/main.a5f3425d.chunk.js"
   ]
 }
